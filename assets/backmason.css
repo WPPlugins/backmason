@@ -1,0 +1,14 @@
+.trasloco .trasloco-scheda { max-width: 900px; margin-top: 16px; }
+.trasloco .tr-barra { height: 14px; background: #dcdcde; border-radius: 7px; overflow: hidden; max-width: 600px; }
+.trasloco #tr-riempimento { height: 100%; width: 0; background: #2271b1; transition: width .3s; }
+.trasloco #tr-lavoro { margin-top: 20px; }
+.trasloco #tr-esito { margin-top: 16px; max-width: 900px; }
+.trasloco .tr-errore { color: #b32d2e; }
+.trasloco #tr-anteprima table { max-width: 700px; }
+.trasloco #tr-anteprima th { width: 180px; }
+.tr-controlli .tr-ok { color: #2a7a2a; }
+.tr-controlli .tr-attenzione { color: #996800; }
+.tr-controlli .tr-no { color: #b32d2e; font-weight: 600; }
+.trasloco [hidden] { display: none !important; }
+.trasloco .tr-parte { margin-right: 1em; }
+.trasloco .tr-quando { width: 12em; }
