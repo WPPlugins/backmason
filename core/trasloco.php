@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const VERSIONE = '0.4.0';
+const VERSIONE = '0.4.1';
 
 require_once __DIR__ . '/Sql.php';
 require_once __DIR__ . '/Db.php';

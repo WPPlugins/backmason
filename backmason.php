@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Backmason
  * Description:       Back up, restore and move your whole WordPress site in one file. Also imports .wpress files. Scheduled and off-site copies.
- * Version:           0.4.0
+ * Version:           0.4.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Hookmason
@@ -35,7 +35,7 @@ if ( defined( 'TRASLOCO_VERSIONE' ) || in_array( 'trasloco/trasloco.php', (array
 	return;
 }
 
-define( 'TRASLOCO_VERSIONE', '0.4.0' );
+define( 'TRASLOCO_VERSIONE', '0.4.1' );
 define( 'TRASLOCO_NOME', 'Backmason' );
 define( 'TRASLOCO_FILE', __FILE__ );
 define( 'TRASLOCO_DIR', __DIR__ );
@@ -69,7 +69,6 @@ if ( is_readable( __DIR__ . '/vendor/freemius/start.php' ) && ( ! is_multisite()
 						'slug'    => 'backmason',
 						'contact' => false,
 						'support' => false,
-						'pricing' => false,
 						'parent'  => array( 'slug' => 'tools.php' ),
 					),
 				);

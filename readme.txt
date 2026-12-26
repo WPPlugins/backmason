@@ -4,7 +4,7 @@ Tags: backup, migration, restore, clone, cloud backup
 Requires at least: 6.0
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.4.0
+Stable tag: 0.4.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -34,7 +34,7 @@ the server or mailbox you choose (your S3-compatible storage, your FTP/FTPS/SFTP
 credentials you enter. The provider's own terms and privacy policy apply. Credentials are stored in a protected file
 in wp-content/backmason, never in the database.
 
-**Freemius**: the plugin includes the Freemius SDK, used for an optional opt-in. After activation you are asked whether to share data: press "Skip" and the plugin works the same. If you press "Allow & Continue", Freemius receives your name and email address, your site address, title and language, the WordPress and PHP versions and, unless you switch that permission off, the list of your plugins and themes. The form shown when you deactivate the plugin is optional: if you fill it in, your answer goes to Freemius when you delete the plugin, together with your name, email and site address unless you tick "Anonymous feedback". Your backups and the content of your site are never sent. [Terms](https://freemius.com/terms/), [Privacy](https://freemius.com/privacy/).
+**Freemius**: the plugin includes the Freemius SDK, used for an optional opt-in and for the upgrade to Backmason Pro, a separate paid version. After activation you are asked whether to share data: press "Skip" and the plugin works the same. If you press "Allow & Continue", Freemius receives your name and email address, your site address, title and language, the WordPress and PHP versions and, unless you switch that permission off, the list of your plugins and themes. The Upgrade item under Tools opens a pricing and checkout page served with Freemius: opening it contacts Freemius with your site address and the plugin version, and Freemius handles the purchase. The form shown when you deactivate the plugin is optional: if you fill it in, your answer goes to Freemius when you delete the plugin, together with your name, email and site address unless you tick "Anonymous feedback". Your backups and the content of your site are never sent. [Terms](https://freemius.com/terms/), [Privacy](https://freemius.com/privacy/).
 
 **Google Drive** (only if you choose it): the plugin talks to oauth2.googleapis.com to connect your account with a code
 you type on a Google page, and to www.googleapis.com to upload, list, download and delete the backup files it created.
@@ -64,6 +64,13 @@ Plain FTP sends your password and your files without encryption: use FTPS or SFT
 FTPS is the explicit kind (the connection starts in the clear and switches to TLS, usually on port 21); the implicit kind on port 990 is not supported. It uses PHP's own stream wrapper (it needs the "allow_url_fopen" setting and OpenSSL) and checks the server certificate with the certificates bundled with WordPress; the folder starts at the root of the server. If your server has a self-signed certificate you can tick "Accept a self-signed or invalid certificate", which is less safe. The server must answer the SIZE command, which common servers do.
 
 SFTP uses the bundled phpseclib library (MIT) with its paragonie/constant_time_encoding dependency (MIT), loaded only when you use SFTP. The server key is remembered and checked on every connection.
+
+= What is in Backmason Pro? =
+
+Site-to-site transfer, a warning about what you would lose before restoring an older backup, an automatic backup before
+updates, anonymized copies, "what changed" between two backups, and import of UpdraftPlus and Duplicator backups. It is
+a separate plugin package, offered from the Upgrade item under Tools: everything in this free version works
+as it is.
 
 = How do I connect Google Drive? =
 
@@ -97,6 +104,9 @@ No. Saved cloud credentials and schedules are removed; the backup files stay unt
 5. Send backups to Google Drive with one click: connect your account, no API keys needed.
 
 == Changelog ==
+
+= 0.4.1 =
+* Upgrade page under Tools: Backmason Pro is now available.
 
 = 0.4.0 =
 * Scheduled backups, retention, email alerts and log.
